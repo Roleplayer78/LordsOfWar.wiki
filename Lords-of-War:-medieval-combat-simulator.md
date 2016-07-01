@@ -1,2 +1,1 @@
-# Lords of War
-**_Medieval Combat Simulator_**
+# Lords of War: **_Medieval Combat Simulator_**
